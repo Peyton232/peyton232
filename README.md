@@ -23,8 +23,8 @@
 ### GitHub activity
 
 <p>
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Peyton232&show_icons=true&count_private=true&hide_border=true" alt="GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Peyton232&langs_count=6&hide_border=true&layout=compact" alt="Top languages" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Peyton232&show_icons=true&count_private=true&hide_border=true&bg_color=00000000&title_color=0e9f6e&icon_color=2563eb&text_color=8b949e" alt="GitHub stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Peyton232&langs_count=6&hide_border=true&layout=compact&bg_color=00000000&title_color=0e9f6e&icon_color=2563eb&text_color=8b949e" alt="Top languages" />
 </p>
 
 <img src="https://raw.githubusercontent.com/Peyton232/Peyton232/output/snake.svg" alt="Contribution snake animation" />
